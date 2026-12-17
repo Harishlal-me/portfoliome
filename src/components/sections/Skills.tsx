@@ -2,12 +2,12 @@
 
 import { motion } from "framer-motion";
 import {
-    SiCplusplus, SiPython, SiJavascript,
+    SiCplusplus, SiPython, SiJavascript, SiMysql, SiSqlite, SiTailwindcss, SiScikitlearn, SiHuggingface, SiMlflow, SiRender,
     SiReact, SiNodedotjs, SiExpress, SiFastapi,
     SiOpencv, SiTensorflow, SiPytorch,
     SiGit, SiDocker, SiLinux, SiStreamlit
 } from "react-icons/si";
-import { BrainCircuit } from "lucide-react";
+import { BrainCircuit, Database, Code2 } from "lucide-react";
 import { TypewriterText } from "@/components/ui/TypewriterText";
 
 const skillsData = [
@@ -19,6 +19,7 @@ const skillsData = [
             { name: "C++", icon: SiCplusplus },
             { name: "Python", icon: SiPython },
             { name: "JavaScript", icon: SiJavascript },
+            { name: "SQL", icon: Database },
         ]
     },
     {
@@ -30,6 +31,10 @@ const skillsData = [
             { name: "Node", icon: SiNodedotjs },
             { name: "Express", icon: SiExpress },
             { name: "FastAPI", icon: SiFastapi },
+            { name: "REST APIs", icon: Code2 },
+            { name: "Tailwind CSS", icon: SiTailwindcss },
+            { name: "MySQL", icon: SiMysql },
+            { name: "SQLite", icon: SiSqlite },
         ]
     },
     {
@@ -40,7 +45,11 @@ const skillsData = [
             { name: "TensorFlow", icon: SiTensorflow },
             { name: "PyTorch", icon: SiPytorch },
             { name: "XGBoost", icon: BrainCircuit },
-            { name: "Streamlit", icon: SiStreamlit },
+            { name: "Scikit-learn", icon: SiScikitlearn },
+            { name: "Transformers", icon: SiHuggingface },
+            { name: "BERT", icon: BrainCircuit },
+            { name: "YOLOv8", icon: SiOpencv },
+            { name: "SHAP / XAI", icon: BrainCircuit },
         ]
     },
     {
@@ -51,6 +60,9 @@ const skillsData = [
             { name: "Git", icon: SiGit },
             { name: "Docker", icon: SiDocker },
             { name: "Linux", icon: SiLinux },
+            { name: "Streamlit", icon: SiStreamlit },
+            { name: "MLflow", icon: SiMlflow },
+            { name: "Render", icon: SiRender },
         ]
     }
 ];

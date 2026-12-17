@@ -70,7 +70,7 @@ export const Contact = () => {
                                     </div>
                                     <div>
                                         <h4 className="text-sm text-neutral-500 font-medium">Email Me</h4>
-                                        <a href="mailto:harishlaloff@gmail.com" className="text-lg hover:underline decoration-neon-cyan">harishlaloff@gmail.com</a>
+                                        <a href="mailto:meharishlal@gmail.com" className="text-lg hover:underline decoration-neon-cyan">meharishlal@gmail.com</a>
                                     </div>
                                 </div>
 

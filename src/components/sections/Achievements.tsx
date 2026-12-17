@@ -6,14 +6,113 @@ import { TypewriterText } from "@/components/ui/TypewriterText";
 
 const achievements = [
     {
-        title: "ICWSM 2026 Research Submission",
-        category: "Research",
+        title: "Selective Object Localization Refinement through CNN–Transformer Gating",
+        category: "Research · Accepted for Presentation",
         icon: BookOpen,
-        date: "Current Focus",
-        description: "Preparing an academic research paper based on my Cyberbullying Detection System. Focused on high-recall BERT fine-tuning for safety-critical NLP moderation tasks.",
+        date: "ICIPCN 2027",
+        description: "Co-authored paper accepted for presentation at the International Conference on Image Processing and Capsule Networks (Paper ID ICIPCN-589). Evaluated bounded feature fusion and selective localization refinement on COCO 2017.",
         color: "text-neon-cyan",
         bg: "bg-neon-cyan/10"
-    }
+    },
+    {
+        title: "Recall-Focused Cyberbullying Detection using Transformer Models",
+        category: "Research · Under Review",
+        icon: BookOpen,
+        date: "2026",
+        description: "Manuscript under review at Computers in Human Behavior (Elsevier). UROP research on recall-oriented BERT evaluation; achieved 94.5% recall and 94.19% F1.",
+        color: "text-neon-purple",
+        bg: "bg-neon-purple/10"
+    },
+    {
+        title: "1st Place — Symposium on Responsible AI Hackathon",
+        category: "Achievement",
+        icon: Trophy,
+        date: "Mar 2026",
+        description: "Built SpeakSense AI in under 24 hours and won first place at the SRMIST hackathon organized with the SRM ACM Student Chapter.",
+        color: "text-neon-pink",
+        bg: "bg-neon-pink/10"
+    },
+    {
+        title: "Best Project & Rank 3 — SRM Insider",
+        category: "Achievement",
+        icon: Trophy,
+        date: "Jun 2026",
+        description: "The Last CEO was selected as Best Project, with an overall individual ranking in the top three of 30+ members.",
+        color: "text-neon-cyan",
+        bg: "bg-neon-cyan/10"
+    },
+    {
+        title: "Fundamentals of Object Oriented Programming",
+        category: "Certification · Elite + Topper (Top 1%)",
+        icon: Award,
+        date: "Apr 2025",
+        description: "NPTEL, IIT Roorkee — scored 94% and placed in the top 1% among 5,246 certified candidates nationally.",
+        color: "text-neon-purple",
+        bg: "bg-neon-purple/10"
+    },
+    {
+        title: "1st Prize — Reuse and Remodel Product",
+        category: "Achievement",
+        icon: Trophy,
+        date: "Nov 2024",
+        description: "Won first prize at the event organized by the Department of Mechanical Engineering, SRMIST.",
+        color: "text-neon-pink",
+        bg: "bg-neon-pink/10"
+    },
+    {
+        title: "Machine Learning Specialization",
+        category: "Certification",
+        icon: Award,
+        date: "Dec 2025",
+        description: "DeepLearning.AI & Stanford Online, Coursera.",
+        color: "text-neon-cyan",
+        bg: "bg-neon-cyan/10"
+    },
+    {
+        title: "Building RAG Agents with LLMs",
+        category: "Certificate of Competency",
+        icon: Award,
+        date: "Mar 2026",
+        description: "NVIDIA.",
+        color: "text-neon-purple",
+        bg: "bg-neon-purple/10"
+    },
+    {
+        title: "Oracle Certified Foundations Associate — Agentic AI",
+        category: "Certification",
+        icon: Award,
+        date: "Aug 2026",
+        description: "Oracle University.",
+        color: "text-neon-pink",
+        bg: "bg-neon-pink/10"
+    },
+    {
+        title: "Artificial Intelligence & Machine Learning",
+        category: "Certification",
+        icon: Award,
+        date: "400 hours",
+        description: "C-DAC MEPZ, MeitY, Government of India — project-based certification programme.",
+        color: "text-neon-cyan",
+        bg: "bg-neon-cyan/10"
+    },
+    {
+        title: "AI-ML Virtual Internship",
+        category: "Certification",
+        icon: Award,
+        date: "Mar 2025",
+        description: "Google for Developers & AICTE — 10-week programme.",
+        color: "text-neon-purple",
+        bg: "bg-neon-purple/10"
+    },
+    {
+        title: "Languages & Interests",
+        category: "Personal",
+        icon: Star,
+        date: "Skills",
+        description: "English, Tamil and Sourashtra (fluent); Hindi (conversational); French (basic, subject topper at higher secondary level). Interests include applied and responsible AI, data privacy, retinal imaging, explainable AI, open-source development and creative writing.",
+        color: "text-neon-pink",
+        bg: "bg-neon-pink/10"
+    },
 ];
 
 export const Achievements = () => {

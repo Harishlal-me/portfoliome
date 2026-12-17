@@ -4,9 +4,9 @@ import { motion, useInView } from "framer-motion";
 import { useEffect, useRef, useState } from "react";
 
 const stats = [
-    { value: 3, label: "Major Projects", suffix: "+" },
+    { value: 7, label: "Major Projects", suffix: "+" },
     { value: 10, label: "Technologies", suffix: "+" },
-    { value: 9.51, label: "CGPA", suffix: "", decimals: 2 },
+    { value: 9.50, label: "CGPA", suffix: "", decimals: 2 },
 ];
 
 const Counter = ({ from = 0, to, decimals = 0, duration = 2 }: { from?: number, to: number, decimals?: number, duration?: number }) => {

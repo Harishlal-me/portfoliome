@@ -35,13 +35,13 @@ export const About = () => {
                             className="space-y-6 text-neutral-400 text-lg leading-relaxed"
                         >
                             <motion.p variants={{ hidden: { opacity: 0, x: -20 }, show: { opacity: 1, x: 0 } }}>
-                                I am a <strong className="text-white font-medium">Third-year B.Tech CSE undergraduate</strong> (CGPA 9.50) at SRM IST, Chennai — with hands-on experience in full-stack development, database systems, and machine learning.
+                                I am a <strong className="text-white font-medium">Third-year B.Tech CSE undergraduate</strong> (CGPA 9.50/10) at SRM IST, Chennai, graduating in 2028. I have completed the three-semester AI &amp; ML minor coursework (CGPA 9.50/10) and have hands-on experience in full-stack development, database systems and machine learning.
                             </motion.p>
                             <motion.p variants={{ hidden: { opacity: 0, x: -20 }, show: { opacity: 1, x: 0 } }}>
-                                Particularly strong in NLP — built safety-critical BERT-based systems achieving <strong className="text-neon-purple font-medium">94.5% recall</strong> with an active <strong className="text-neon-cyan font-medium">ICWSM 2026</strong> research submission.
+                                My research spans NLP and computer vision: a BERT moderation system achieved <strong className="text-neon-purple font-medium">94.5% recall</strong>, and my CNN–Transformer localization paper is accepted for presentation at <strong className="text-neon-cyan font-medium">ICIPCN 2027</strong>.
                             </motion.p>
                             <motion.p variants={{ hidden: { opacity: 0, x: -20 }, show: { opacity: 1, x: 0 } }}>
-                                Keen to contribute to engineering and research challenges across software, data, and AI domains.
+                                Interested in responsible AI, model evaluation, explainable AI, data privacy and retinal image analysis. I also enjoy open-source development, hackathons and creative writing (author of “The Unwelcomed Ride”).
                             </motion.p>
                         </motion.div>
 
@@ -80,7 +80,7 @@ export const About = () => {
                                     <Code2 className="w-6 h-6" />
                                 </div>
                                 <h3 className="text-white font-semibold mb-2">Full-Stack Development</h3>
-                                <p className="text-sm text-neutral-500">React, Node.js, Express.js, FastAPI, MySQL &amp; PostgreSQL.</p>
+                                <p className="text-sm text-neutral-500">React, Node.js, Express.js, FastAPI, REST APIs, MySQL &amp; SQLite.</p>
                             </motion.div>
 
                             <motion.div
@@ -91,8 +91,8 @@ export const About = () => {
                                 <div className="w-12 h-12 rounded-full bg-neon-pink/10 flex items-center justify-center mb-4 text-neon-pink group-hover:scale-110 transition-transform">
                                     <FlaskConical className="w-6 h-6" />
                                 </div>
-                                <h3 className="text-white font-semibold mb-2">UROP Research · ICWSM 2026</h3>
-                                <p className="text-sm text-neutral-500">Active manuscript submission for ICWSM 2026 on safety-critical NLP &amp; content moderation under Dr. G. Balamurugan.</p>
+                                <h3 className="text-white font-semibold mb-2">Research · NLP &amp; Computer Vision</h3>
+                                <p className="text-sm text-neutral-500">BERT content moderation manuscript under review at Computers in Human Behavior (Elsevier), under Dr. G. Balamurugan. APG-ASR paper accepted for presentation at ICIPCN 2027.</p>
                             </motion.div>
                         </motion.div>
                     </div>

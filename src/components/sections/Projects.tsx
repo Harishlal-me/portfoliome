@@ -9,13 +9,24 @@ import { TypewriterText } from "@/components/ui/TypewriterText";
 
 const projects = [
     {
+        title: "APG-ASR — Gated CNN–Transformer Detector",
+        slug: "apg-asr",
+        icon: ShieldCheck,
+        description: "Hybrid object detection with bounded feature fusion and selective inference refinement. Precision improved from 0.45 to 0.60; paper accepted for presentation at ICIPCN 2027.",
+        tech: ["Python", "PyTorch", "YOLOv8", "Transformers"],
+        github: "https://github.com/Harishlal-me/APG-ASR",
+        demo: "",
+        color: "neon-cyan",
+        gradient: "from-cyan-500/20 to-cyan-900/20",
+    },
+    {
         title: "The Last CEO – AI Strategy Simulator",
         slug: "the-last-ceo",
         icon: Building2,
-        description: "Quarterly business-strategy simulation where decisions are scored by a live XGBoost prediction engine. Features an LLM strategic advisor (Llama 3.1) and SHAP-based explainability.",
+        description: "Quarterly business-strategy simulation where decisions are scored by a live XGBoost prediction engine. Features a Groq Llama 3.1 advisor and SHAP explanations. Best Project, SRM Insider (Jun 2026).",
         tech: ["FastAPI", "React", "XGBoost", "scikit-learn"],
-        github: "https://github.com/shreyascode11/The-Last-CEO",
-        demo: "https://github.com/shreyascode11/The-Last-CEO",
+        github: "https://github.com/Harishlal-me/the_last_ceo_ml",
+        demo: "https://the-last-ceo-eight.vercel.app",
         color: "neon-cyan",
         gradient: "from-cyan-500/20 to-cyan-900/20",
     },
@@ -23,7 +34,7 @@ const projects = [
         title: "Cyberbullying Detection System with BERT",
         slug: "cyberbullying-detection",
         icon: ShieldCheck,
-        description: "Fine-tuned a BERT model achieving 94.5% recall and 94.19% F1-score for cyberbullying detection with a safety-critical focus on minimizing false negatives. Deployed as a Streamlit web application and extended into an ICWSM 2026 research submission.",
+        description: "Fine-tuned a BERT model achieving 94.5% recall and 94.19% F1-score for cyberbullying detection with a safety-critical focus on minimizing false negatives. Deployed as a Streamlit web application and extended into a manuscript under review at Computers in Human Behavior (Elsevier).",
         tech: ["PyTorch", "BERT", "Python", "Streamlit"],
         github: "https://github.com/Harishlal-me/cyberbullydectetion",
         demo: "https://github.com/Harishlal-me/cyberbullydectetion",
@@ -31,10 +42,10 @@ const projects = [
         gradient: "from-purple-500/20 to-purple-900/20",
     },
     {
-        title: "SpeakScense — AI Language Coach",
+        title: "SpeakSense AI — Language Coach",
         slug: "speakscense",
         icon: MessageSquare,
-        description: "An advanced AI-powered language coaching application providing dynamic conversational scenarios and real-time, granular feedback on grammar and pronunciation.",
+        description: "Hackathon-winning real-time language coach built in under 24 hours, with four LLM-driven scenarios, structured feedback and session scoring.",
         tech: ["React", "FastAPI", "SQLite", "Groq API"],
         github: "https://github.com/Harishlal-me/speaskscenseAI",
         demo: "https://github.com/Harishlal-me/speaskscenseAI",
@@ -58,8 +69,8 @@ const projects = [
         icon: Building2,
         description: "Full-stack campus lost-and-found management platform with intelligent item matching and automated admin workflows. Built with a normalized MySQL schema, JWT API, and role-based access control. Implemented a Jaccard similarity matching engine.",
         tech: ["React", "Express.js", "MySQL", "Tailwind CSS"],
-        github: "https://github.com/Harishlal-me/uiofdbms",
-        demo: "https://github.com/Harishlal-me/uiofdbms",
+        github: "https://github.com/Harishlal-me/CampusSafe",
+        demo: "https://github.com/Harishlal-me/CampusSafe",
         color: "neon-cyan",
         gradient: "from-cyan-500/20 to-cyan-900/20",
     },
@@ -198,7 +209,7 @@ export const Projects = () => {
                                                 <Github className="w-4 h-4" />
                                                 <span className="sr-only">GitHub Repository</span>
                                             </a>
-                                            <a
+                                            {project.demo && <a
                                                 href={project.demo}
                                                 target="_blank"
                                                 rel="noopener noreferrer"
@@ -206,7 +217,7 @@ export const Projects = () => {
                                             >
                                                 <ExternalLink className="w-4 h-4" />
                                                 <span className="sr-only">Live Demo</span>
-                                            </a>
+                                            </a>}
                                         </div>
                                         <Link
                                             href={`/projects/${project.slug}`}

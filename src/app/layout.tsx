@@ -16,7 +16,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Harishlal ME | AI/ML Researcher & Developer",
-  description: "Portfolio of Harishlal ME, AI/ML researcher and developer specializing in safety-critical NLP systems and modern web applications.",
+  description: "Portfolio of Harishlal ME, AI/ML researcher and developer specializing in computer vision, safety-critical NLP, explainable AI and full-stack applications. B.Tech CSE at SRM IST, Class of 2028.",
 };
 
 import { AnimatedCursor } from "@/components/ui/AnimatedCursor";

@@ -5,8 +5,24 @@ import { notFound } from "next/navigation";
 // Mock database for case studies
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 const projectData: Record<string, any> = {
+    "apg-asr": {
+        title: "APG-ASR — Gated CNN–Transformer Detector with Agentic Inference",
+        description: "Selective Object Localization Refinement through CNN–Transformer Gating. Accepted for presentation at ICIPCN 2027 (Paper ID ICIPCN-589).",
+        tech: ["Python", "PyTorch", "YOLOv8", "Transformers", "COCO 2017"],
+        github: "https://github.com/Harishlal-me/APG-ASR",
+        demo: "",
+        color: "text-neon-cyan",
+        bg: "bg-neon-cyan/10",
+        icon: ShieldCheck,
+        problem: "Naive CNN–Transformer fusion can destabilize detection training and refinement of every region increases computational cost.",
+        solution: "Bounded feature fusion preserves the CNN signal, while a selective propose–filter–recheck inference layer revisits only uncertain regions.",
+        architecture: "A YOLOv8 CNN detector with gated transformer feature fusion, implemented in PyTorch. The gate caps transformer influence at about 3.5% of feature magnitude, and selective inference reprocesses about 5% of spatial regions.",
+        features: ["Bounded CNN–Transformer fusion", "Selective agentic localization refinement", "COCO 2017 validation (5,000 images)", "Paper accepted for presentation at ICIPCN 2027"],
+        challenges: "Addressing gradient collapse in a naive hybrid detector and refining localization while limiting reprocessing cost.",
+        results: "Restored stable training from 0.31 to 0.33 mAP@50 on the 5,000-image COCO 2017 validation set. Selective refinement improved precision from 0.45 to 0.60, with latency under 100 ms per image in the reported experiment."
+    },
     "speakscense": {
-        title: "SpeakScense — AI Language Coach",
+        title: "SpeakSense AI — Language Coach",
         description: "An advanced AI-powered language coaching application designed to provide dynamic and contextual language learning experiences through real-time grammar, fluency, and pronunciation feedback.",
         tech: ["React", "FastAPI", "Python", "SQLite", "Groq API"],
         github: "https://github.com/Harishlal-me/speaskscenseAI",
@@ -19,7 +35,7 @@ const projectData: Record<string, any> = {
         architecture: "React frontend handles interactive audio/text coaching UI, connecting to a Python FastAPI backend. The API layer structures strict prompt templates sent to the Groq API, while a local SQLite database tracks user performance history.",
         features: ["Dynamic Scenario Coaching", "Intelligent Level Detection", "Granular Phrasing Feedback (Good/Better/Best)", "Targeted Pronunciation Tips", "Session Scoring Analysis"],
         challenges: "Enforcing strict JSON grammar on the Groq LLM API to ensure highly structured pedagogical feedback without sacrificing the natural flow of the conversational coaching persona.",
-        results: "Delivered a fully functional AI-driven tutoring platform that acts as a personalized linguistic coach, accurately bridging the gap between basic vocabulary memorization and true conversational fluency."
+        results: "Built and shipped a working prototype in under 24 hours, winning first place at the SRMIST Symposium on Responsible AI hackathon (March 2026)."
     },
     "chatshield-ai": {
         title: "ChatShield AI — Content Moderation",
@@ -41,7 +57,7 @@ const projectData: Record<string, any> = {
         title: "The Last CEO – AI Strategy Simulator",
         description: "An AI-powered business strategy simulator where you lead a company through the AI revolution to 2035 — every quarterly decision is scored by a live XGBoost prediction engine.",
         tech: ["FastAPI", "React", "XGBoost", "TypeScript", "Python"],
-        github: "https://github.com/shreyascode11/The-Last-CEO",
+        github: "https://github.com/Harishlal-me/the_last_ceo_ml",
         demo: "https://the-last-ceo-eight.vercel.app",
         color: "text-neon-cyan",
         bg: "bg-neon-cyan/10",
@@ -51,11 +67,11 @@ const projectData: Record<string, any> = {
         architecture: "React frontend with Zustand state and a 3D playable office (React Three Fiber), communicating via a FastAPI backend. XGBoost prediction engine runs inference, and SHAP powers explainability.",
         features: ["Live ML Predictions (XGBoost)", "Explainable AI via SHAP", "AI Advisor (Groq Llama 3.1)", "Dynamic Crisis & Event Engine"],
         challenges: "Integrating a live XGBoost model within a fast-paced game loop, normalizing complex inputs, and parsing SHAP attributions dynamically into plain English using an LLM.",
-        results: "Delivered an immersive educational simulator that realistically models 10-year LTV ROI and AI adoption, culminating in 8 distinct narrative endings."
+        results: "Awarded Best Project at SRM Insider in June 2026. Led backend and ML architecture, integrating XGBoost, SHAP and a Groq Llama 3.1 advisor; deployed the FastAPI backend on Render."
     },
     "cyberbullying-detection": {
         title: "Cyberbullying Detection System with BERT",
-        description: "Fine-tuned a BERT model achieving 94.5% recall and 94.19% F1-score for cyberbullying detection with a safety-critical focus on minimizing false negatives. Deployed as a Streamlit web application and extended into an ICWSM 2026 research submission.",
+        description: "Fine-tuned a BERT model achieving 94.5% recall and 94.19% F1-score for cyberbullying detection with a safety-critical focus on minimizing false negatives. Deployed as a Streamlit web application and extended into a manuscript under review at Computers in Human Behavior (Elsevier).",
         tech: ["PyTorch", "BERT", "Python", "Streamlit", "Transformers"],
         github: "https://github.com/Harishlal-me/cyberbullydectetion",
         demo: "https://github.com/Harishlal-me/cyberbullydectetion",
@@ -67,23 +83,23 @@ const projectData: Record<string, any> = {
         architecture: "Data pipeline built in Python, tokenization via HuggingFace Transformers, PyTorch classification head, and a lightweight Streamlit front-end for real-time text evaluation.",
         features: ["High recall contextual classification", "Real-time inference API", "Safety-critical evaluation pipeline", "Interactive Streamlit UI"],
         challenges: "Balancing precision and recall was extremely difficult due to the subjective nature of toxicity in edge cases. Fine-tuning required extensive hyperparameter optimization.",
-        results: "Achieved an industry-competitive 94.5% recall and 94.19% F1-score. The methodology and findings are currently being formalized for an ICWSM 2026 conference submission."
+        results: "The cross-entropy BERT model achieved 94.50% recall and 94.19% F1 on the 9,475-item test set. Compared cross-entropy and focal loss, calibrated thresholds, and analyzed false negatives. Manuscript currently under review at Computers in Human Behavior (Elsevier)."
     },
     "campussafe": {
         title: "CampusSafe – Lost & Found Management",
         description: "Full-stack campus lost-and-found management platform with intelligent item matching and automated admin workflows.",
         tech: ["React", "Express.js", "MySQL", "Tailwind CSS", "JWT", "PDFKit"],
-        github: "https://github.com/Harishlal-me/campussafe",
-        demo: "https://github.com/Harishlal-me/campussafe",
+        github: "https://github.com/Harishlal-me/CampusSafe",
+        demo: "https://github.com/Harishlal-me/CampusSafe",
         color: "text-neon-cyan",
         bg: "bg-neon-cyan/10",
         icon: Building2,
         problem: "University campuses suffer from heavily fragmented lost-and-found processes, leading to low recovery rates and frustrated students.",
-        solution: "A centralized, intelligent digital hub that connects finders with losers via a smart matching algorithm and robust administrative tools.",
+        solution: "A centralized, intelligent digital hub that connects people who find items with their owners via a smart matching algorithm and robust administrative tools.",
         architecture: "React frontend, Express.js REST API secured by JWT, relying on a deeply normalized 11-table MySQL database structure.",
         features: ["Jaccard similarity intelligent matching (40-95% confidence)", "Role-based access control (Admin/Student)", "Automated PDF institutional reporting", "Real-time claim updates"],
         challenges: "Designing an efficient string-matching algorithm that could confidently pair vaguely described lost items with found items without massive database overhead.",
-        results: "Successfully modeled a highly scalable application capable of handling thousands of users and items, greatly streamlining administrative workflows."
+        results: "Implemented item matching, role-based claim workflows and institutional PDF reports on an 11-table normalized MySQL schema."
     },
     "stock-analysis": {
         title: "AI-Driven Stock Analysis System",
